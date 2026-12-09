@@ -7,7 +7,7 @@ begitu tangisan terdeteksi, lampu hangat di kamar orang tua menyala lembut
 jadi orang tua bangun sebelum tangisan makin keras.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/7WPjJ_3PQJg
 
 ## Komponen
 
